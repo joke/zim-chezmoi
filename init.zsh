@@ -1,7 +1,6 @@
-((${+commands[chezmoi]} || ${+commands[asdf]} && ${+functions[_direnv_hook]})) && () {
+((${+commands[chezmoi]})) && () {
 
-  local command=${commands[chezmoi]:-"$(${commands[asdf]} which chezmoi 2>/dev/null)"}
-  [[ -z $command ]] && return 1
+  local command=${commands[chezmoi]}
 
   local compfile=$1/functions/_chezmoi
   if [[ ! -e $compfile || $compfile -ot $command ]]; then
