@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.0](https://github.com/joke/zim-chezmoi/compare/v1.1.2...v2.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* the module now loads only if the tool is on PATH when the shell starts. Setups that rely on asdf with direnv, without asdf shims on PATH, no longer get completions or init scripts.
+
+### Features
+
+* remove the asdf fallback ([bda072e](https://github.com/joke/zim-chezmoi/commit/bda072eeccaf26a058d9549ddfaea74191cd7977))
+
+
+### Bug Fixes
+
+* regenerate cached files reliably ([e40d873](https://github.com/joke/zim-chezmoi/commit/e40d873285003277de2d11a7e40798e06fdf5ecf))
+* skip dotfiles in the zsh hooks ([baa85cd](https://github.com/joke/zim-chezmoi/commit/baa85cd36f33373bf47079d273c661c815ca05e7))
+
 ## [1.1.2](https://github.com/joke/zim-chezmoi/compare/v1.1.1...v1.1.2) (2023-03-12)
 
 
