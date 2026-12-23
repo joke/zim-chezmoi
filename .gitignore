@@ -1,0 +1,4 @@
+.*.stamp
+.*.tmp.*
+*.zwc
+*.zwc.old
